@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vanguard-ui",
+  "displayName": "Vanguard UI",
+  "version": "1.0.0",
+  "description": "Breakthrough, anti-safe UI/UX design-engineering system that bans safe defaults, enforces original visual worlds, and ships craft-grade interfaces.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Design a breakthrough landing page with /vanguard-ui and eliminate the safest direction",
+    "Redesign this dashboard structurally with /vanguard-ui without copying any SaaS template",
+    "Run a real-browser visual critique and motion polish pass on our current UI"
+  ],
+  "author": {
+    "name": "Joseph Vu",
+    "url": "https://github.com/baveku"
+  },
+  "homepage": "https://github.com/baveku/vanguard-ui",
+  "repository": "https://github.com/baveku/vanguard-ui",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "frontend",
+    "anti-slop",
+    "typography",
+    "motion"
+  ]
+}

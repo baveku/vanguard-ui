@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- 1:1 square icon with ~10% transparent outer padding, legible on both light and dark themes -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#141418" stroke="#E63946" stroke-width="4"/>
+  <!-- Corner precision registration ticks -->
+  <path d="M26 30H38M90 30H102M26 98H38M90 98H102" stroke="#3E3E4B" stroke-width="2" stroke-linecap="square"/>
+  <!-- Left diagonal stroke (crisp warm white) -->
+  <path d="M34 36H52L69 94H57L34 36Z" fill="#F8F8F6"/>
+  <!-- Right ascending blade (vermilion signal red, flush at apex and top edge) -->
+  <path d="M76 36H94L71 94H57L76 36Z" fill="#E63946"/>
+  <!-- Precision top center pip -->
+  <rect x="60" y="24" width="8" height="4" fill="#E63946"/>
+</svg>
